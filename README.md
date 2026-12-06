@@ -51,5 +51,5 @@ The player character and moon model came from Sketchfab. The buildings and tree 
 | Adjusting render scale and camera settings | 0.5 |
 | Adding Rher, lowering the moon's resolution, adding its glow, and adding ambience | 0.5 |
 | Setting up the GitHub repository | 0.5 |
-| Making the README | 1 |
-| **Total** | **14.5** |
+| Making the README | 1.5 |
+| **Total** | **15** |
