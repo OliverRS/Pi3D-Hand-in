@@ -2,7 +2,7 @@
 
 <img width="256" height="352" alt="p3poster" src="https://github.com/user-attachments/assets/07b2ea92-dc67-4398-9f08-3378696ee5d1" />
 
-
+https://github.com/user-attachments/assets/6c05da95-6a9c-49f5-92a1-2f7a19609b54
 ## Overview
 
 The idea for the project was to translate, albeit shoddily, the starting area from the  videogame “Fear & Hunger 2: Termina (A game made in RPG Maker), into 3d. The player controls a 3d model of one of the game’s playable characters, Karin Sauer, from a 3rd person perspective. The goal of the project was a try to translate the original game’s oppressive atmosphere and general vibe into the 3rd dimension. The project doesn’t adapt the original game’s combat system or anything of the like, the goal was exclusively on recreating the atmosphere.
