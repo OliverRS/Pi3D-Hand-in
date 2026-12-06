@@ -1,7 +1,7 @@
 # Pi3D-Hand-in
 
+<img width="256" height="352" alt="p3poster" src="https://github.com/user-attachments/assets/07b2ea92-dc67-4398-9f08-3378696ee5d1" />
 
-(README-media/Termina3D-poster.png)(README-media/Video%20Project.mp4)
 
 ## Overview
 
